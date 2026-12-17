@@ -199,3 +199,12 @@ Special thanks to:
 **[Get started with a consultation today!](https://sowrav-hasan.netlify.app/#contact)**
 
 *Building the future of web, one project at a time.* ⚡
+
+
+---
+
+## 🌐 Live Site
+
+The current live portfolio is at **https://sowravhasan.pages.dev/** — web development, AI solutions, and selected projects.
+
+Also check out **[Pixira](https://pixira.pages.dev/)**, my free, private, browser-based image converter, compressor, upscaler, and background remover.
